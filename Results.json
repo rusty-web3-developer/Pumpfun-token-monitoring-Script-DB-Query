@@ -1,0 +1,62 @@
+[
+  {
+    "mint": "GuETJT65ZdWSJbr3JHJYkqmrn7EtoskAfTN9sDUYpump",
+    "name": "Ghost Room",
+    "symbol": "GRoom",
+    "creator": "FiaTge4J6Ras7Wa8SXNm6PWjsxj9Q3UioqhjX8urWarv",
+    "created_at": "2025-11-10T09:48:15+00:00",
+    "complete_at": "2025-11-10T21:29:53.307Z",
+    "ath_usd": 971095.3975933507,
+    "current_usd_market_cap": "78284",
+    "bonding_complete": "true",
+    "buys_count": "245",
+    "sells_count": "281",
+    "liquidity_usd": "23565.409089732588",
+    "holders_count": "112"
+  },
+  {
+    "mint": "57gn7n4MKUr8Ec7rjGVSp8F7EXiYVkqevTrqMy4spump",
+    "name": "AGENT POLY",
+    "symbol": "POLYGENT",
+    "creator": "Cv2LC1h6cHHkW5oqgvS7vR3SaEhUdUzv5PED5hiU2Fma",
+    "created_at": "2025-11-09T20:23:33+00:00",
+    "complete_at": "2025-11-11T08:46:51.713Z",
+    "ath_usd": 270700,
+    "current_usd_market_cap": "27079",
+    "bonding_complete": "true",
+    "buys_count": "504",
+    "sells_count": "377",
+    "liquidity_usd": "16444.559886562696",
+    "holders_count": "143"
+  },
+  {
+    "mint": "FdFUGJSzJXDCZemQbkBwYs3tZEvixyEc8cZfRqJrpump",
+    "name": "BearifiedCo",
+    "symbol": "BEARCO",
+    "creator": "Bp5kHG22PVBEN4pNgy8aK3HyR7iaQMaGbAXdAPoHcs92",
+    "created_at": "2025-11-10T13:01:30+00:00",
+    "complete_at": "2025-11-11T14:26:20.269Z",
+    "ath_usd": 389280,
+    "current_usd_market_cap": "24335",
+    "bonding_complete": "true",
+    "buys_count": "592",
+    "sells_count": "533",
+    "liquidity_usd": "19895.03747674975",
+    "holders_count": "225"
+  },
+  {
+    "mint": "FkdpsuYhtWnmLctmVki1ugKdxLj4nXco7XCLGcx1pump",
+    "name": "LMEOW",
+    "symbol": "LMEOW",
+    "creator": "GUjhVMXftb5zrB4JDKU7kGZt6kSk1Tcqrk2b7ouPxu98",
+    "created_at": "2025-11-11T11:40:26+00:00",
+    "complete_at": "2025-11-11T20:13:17.699Z",
+    "ath_usd": 879200,
+    "current_usd_market_cap": "87925",
+    "bonding_complete": "true",
+    "buys_count": "1359",
+    "sells_count": "1081",
+    "liquidity_usd": "18530.715693428472",
+    "holders_count": "128"
+  }
+]
