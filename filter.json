@@ -1,0 +1,15 @@
+{
+  "volume": {
+    "min": 40919,
+    "max": 330433
+  },
+  "liquidity_usd": {
+    "min" : 10953,
+    "max" : 24715
+  },
+  "current_usd_market_cap" : {
+    "min" : 24333,
+    "max" : 87926
+  }
+}
+
